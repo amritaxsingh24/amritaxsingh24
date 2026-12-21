@@ -5,7 +5,7 @@
 <!-- ========================================================= -->
 
 <p align="center">
-  <img
+  <img 
     src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:090014,30:16002B,55:2E1065,75:5B21B6,100:8B5CF6&text=AMRITA%20SINGH&fontColor=FFFFFF&fontSize=62&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%2FML%20%7C%20PROBLEM%20SOLVING&descAlignY=60&descSize=18&animation=twinkling&stroke=8B5CF6&strokeWidth=1"
     width="100%"
   /> 
